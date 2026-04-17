@@ -2,13 +2,6 @@
 
 Projeto com API (FastAPI), scraper (Selenium) e dashboard (Streamlit) para imóveis do DF.
 
-## Requisitos
-
-- Python 3.11+
-- `uv` instalado
-- MySQL 8+
-- Google Chrome (necessario para o scraper)
-
 ## Passo a passo (primeira execucao)
 
 1. **Banco de dados**  
